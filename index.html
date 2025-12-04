@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Company - Landing Page</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f6f9fc;
+            color: #333;
+        }
+
+        /* NAVIGATION */
+        header {
+            background: #ffffff;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            padding: 15px 40px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background: linear-gradient(to right, #005CFF, #00D4FF);
+            color: white;
+            text-align: center;
+            padding: 120px 20px;
+            height: 300px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+        }
+
+        .hero button {
+            padding: 14px 32px;
+            border: none;
+            background: white;
+            color: #005CFF;
+            font-size: 1rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* FEATURES */
+        .section {
+            padding: 80px 40px;
+            text-align: center;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-box {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        
+
+        /* SERVICES */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .service-box {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+        
+        } 
+
+         
+
+
+        /* CONTACT */
+        form {
+            max-width: 600px;
+            margin: auto;
+            display: grid;
+            gap: 20px;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        input, textarea {
+            padding: 12px;
+            width: 100%;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button.submit {
+            background: #005CFF;
+            color: white;
+            border: none;
+            padding: 14px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <nav>
+        <div class="logo"><strong>YourCompany</strong></div>
+        <div>
+            <!-- <a href="#features">Features</a> -->
+            <a href="#home">Home</a> 
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <h1>Welcome to YourCompany</h1>
+    <p>We help businesses grow through innovation, technology, and strategy.</p>
+    <button>Get Started</button>
+</section>
+
+
+
+<!-- SERVICES SECTION -->
+<section class="section" id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service-box">
+            <h3>Web Development</h3>
+            <p>Custom websites built from the ground up using modern technologies.</p>
+        </div>
+        <div class="service-box">
+            <h3>Mobile Apps</h3>
+            <p>iOS & Android apps designed for speed and user experience.</p>
+        </div>
+        <div class="service-box">
+            <h3>Brand Strategy</h3>
+            <p>We help brands grow through smart planning and digital marketing.</p>
+        </div>
+    </div>
+</section>  
+
+
+
+<!-- CONTACT FORM -->
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" rows="5"></textarea>
+        <button class="submit" type="submit">Send Message</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+
+
+<footer style="background:#0d1b2a; color:white; padding:60px 20px;">
+
+    <div style="
+        max-width:1200px;
+        margin:auto;
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:40px;
+    ">
+
+        <!-- COMPANY INFO -->
+        <div>
+            <h3 style="margin-bottom:15px;">YourCompany</h3>
+            <p>
+                Building innovative solutions that help businesses grow and succeed.
+            </p>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div>
+            <h4 style="margin-bottom:10px;">Quick Links</h4>
+            <ul style="list-style:none; padding:0; line-height:1.8;">
+                <li><a href="#features" style="color:white; text-decoration:none;">Features</a></li>
+                <li><a href="#about" style="color:white; text-decoration:none;">About</a></li>
+                <li><a href="#services" style="color:white; text-decoration:none;">Services</a></li>
+                <li><a href="#contact" style="color:white; text-decoration:none;">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- CONTACT INFO -->
+        <div>
+            <h4 style="margin-bottom:10px;">Contact</h4>
+            <p>Email: info@yourcompany.com</p>
+            <p>Phone: +1 (555) 123-4567</p>
+            <p>Address: 123 Business Avenue, NY</p>
+        </div>
+
+        <!-- SOCIAL ICONS -->
+        <div>
+            <h4 style="margin-bottom:10px;">Follow Us</h4>
+            <div style="display:flex; gap:15px; margin-top:10px;">
+                <!-- Facebook -->
+                <a href="#" style="color:white;">
+                    <svg width="28" height="28" fill="white" viewBox="0 0 24 24">
+                        <path d="M22 12.07C22 6.48 17.52 2 11.93 2S2 6.48 2 12.07c0 5.01 3.66 9.17 8.44 9.93v-7.03H7.9v-2.9h2.54V9.87c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.44 2.9h-2.34V22c4.78-.76 8.44-4.92 8.44-9.93z"/>
+                    </svg>
+                </a>
+
+                <!-- Twitter -->
+                <a href="#" style="color:white;">
+                    <svg width="28" height="28" fill="white" viewBox="0 0 24 24">
+                        <path d="M22.46 6c-.77.35-1.6.58-2.46.69a4.26 4.26 0 0 0 1.88-2.37 8.46 8.46 0 0 1-2.7 1.03A4.22 4.22 0 0 0 16.11 4c-2.33 0-4.22 1.9-4.22 4.24 0 .33.03.65.1.96-3.51-.18-6.63-1.88-8.72-4.46a4.28 4.28 0 0 0-.57 2.14c0 1.48.74 2.78 1.87 3.55a4.18 4.18 0 0 1-1.91-.53v.05c0 2.07 1.46 3.8 3.4 4.19a4.18 4.18 0 0 1-1.9.07c.54 1.7 2.12 2.94 3.98 2.98A8.49 8.49 0 0 1 2 19.54a11.94 11.94 0 0 0 6.29 1.85c7.55 0 11.68-6.3 11.68-11.77V9c.8-.6 1.5-1.3 2.05-2.1z"/>
+                    </svg>
+                </a>
+
+                <!-- LinkedIn -->
+                <a href="#" style="color:white;">
+                    <svg width="28" height="28" fill="white" viewBox="0 0 24 24">
+                        <path d="M20.45 20.45h-3.55v-5.3c0-1.27-.02-2.91-1.77-2.91-1.78 0-2.05 1.38-2.05 2.81v5.4H9.53V9h3.4v1.56h.05c.47-.89 1.61-1.82 3.32-1.82 3.55 0 4.2 2.34 4.2 5.39v6.31zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.57V9h3.55v11.45z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <hr style="margin:40px 0; border-color:rgba(255,255,255,0.2);" />
+
+    <p style="text-align:center; font-size:0.9rem;">
+        &copy; 2025 YourCompany. All rights reserved.
+    </p>
+
+</footer>
+
+
+</body>
+</html>
